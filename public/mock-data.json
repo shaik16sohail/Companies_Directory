@@ -1,0 +1,77 @@
+[
+  {
+    "companyName": "TechNova Solutions",
+    "location": "Bangalore, India",
+    "industry": "Information and Technology"
+  },
+  {
+    "companyName": "GreenLeaf Organics",
+    "location": "San Francisco, USA",
+    "industry": "Agriculture"
+  },
+  {
+    "companyName": "FinBridge Capital",
+    "location": "New York, USA",
+    "industry": "Finance"
+  },
+  {
+    "companyName": "EduCraft Innovations",
+    "location": "London, UK",
+    "industry": "Education"
+  },
+  {
+    "companyName": "MediCare Plus",
+    "location": "Berlin, Germany",
+    "industry": "Healthcare"
+  },
+  {
+    "companyName": "CodeSphere Labs",
+    "location": "Hyderabad, India",
+    "industry": "Information and Technology"
+  },
+  {
+    "companyName": "AgriRoots Pvt Ltd",
+    "location": "Nairobi, Kenya",
+    "industry": "Agriculture"
+  },
+  {
+    "companyName": "LearnHub Academy",
+    "location": "Toronto, Canada",
+    "industry": "Education"
+  },
+  {
+    "companyName": "Wellness First",
+    "location": "Melbourne, Australia",
+    "industry": "Healthcare"
+  },
+  {
+    "companyName": "ByteWise Technologies",
+    "location": "Austin, USA",
+    "industry": "Information and Technology"
+  },
+  {
+    "companyName": "Harvest Harmony",
+    "location": "Madrid, Spain",
+    "industry": "Agriculture"
+  },
+  {
+    "companyName": "FutureBank Corp",
+    "location": "Zurich, Switzerland",
+    "industry": "Finance"
+  },
+  {
+    "companyName": "SmartLearn Edutech",
+    "location": "Chennai, India",
+    "industry": "Education"
+  },
+  {
+    "companyName": "MediLine Services",
+    "location": "Oslo, Norway",
+    "industry": "Healthcare"
+  },
+  {
+    "companyName": "NextGen IT Solutions",
+    "location": "Seoul, South Korea",
+    "industry": "Information and Technology"
+  }
+]
