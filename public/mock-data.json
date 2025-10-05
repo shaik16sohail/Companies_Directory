@@ -73,5 +73,26 @@
     "companyName": "NextGen IT Solutions",
     "location": "Seoul, South Korea",
     "industry": "Information and Technology"
+  },
+  {
+    "companyName": "FutureBank Corp",
+    "location": "Zurich, Switzerland",
+    "industry": "Finance"
+  },
+  {
+    "companyName": "SmartLearn Edutech",
+    "location": "Chennai, India",
+    "industry": "Education"
+  },
+  {
+    "companyName": "MediLine Services",
+    "location": "Oslo, Norway",
+    "industry": "Healthcare"
+  },
+  {
+    "companyName": "NextGen IT Solutions",
+    "location": "Seoul, South Korea",
+    "industry": "Information and Technology"
   }
+
 ]
